@@ -1,0 +1,77 @@
+@import url("https://fonts.googleapis.com/css2?family=Tektur:wght@400..900&display=swap");
+@import "bootstrap-icons/font/bootstrap-icons.css";
+
+:root {
+  --main: #533b29;
+  --second: #efd28d;
+  --white: #f9f9f9;
+  --lightGray: #ebebeb;
+  --black: #080e0b;
+  --red: #ff3e3e;
+}
+
+* {
+  font-family: "Tektur", Arial, Helvetica, sans-serif;
+  box-sizing: border-box !important;
+  margin: 0;
+  padding: 0;
+}
+
+*::selection {
+  background-color: var(--main);
+  color: var(--second);
+}
+
+body {
+  background-color: var(--white) !important;
+  max-width: 100vw;
+  height: 100vh;
+}
+
+input {
+  border: 1px solid var(--black);
+}
+
+a {
+  text-decoration: none !important;
+}
+
+ul {
+  list-style: none;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.breadcrumb-item a {
+  color: var(--black);
+}
+
+button {
+  cursor: pointer;
+}
+
+body > section {
+  padding: 0 3rem;
+}
+
+.content {
+  padding: 0 3rem !important;
+}
+
+h2 {
+  margin-bottom: 0 !important;
+}
+
+/* Chrome, Edge e Safari */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--main);
+}
+
+::-webkit-scrollbar-thumb {
+  padding: 0;
+  background-color: var(--second);
+}
